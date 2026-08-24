@@ -1,0 +1,14 @@
+{
+  "name": "assignment5-retail-store",
+  "version": "1.0.0",
+  "description": "Assignment 5 - Part 3 Node.js + MySQL solution",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mysql2": "^3.10.0",
+    "dotenv": "^16.4.5"
+  }
+}
